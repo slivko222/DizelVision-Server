@@ -1,0 +1,10 @@
+{
+  "name": "dizelvision-server-v5",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WebSocket relay for a three-client visual QA session",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=20"},
+  "dependencies": {"ws": "^8.18.0"}
+}
